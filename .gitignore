@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# VS Code
+.vscode/
+
+# IDE
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ZIP files
+*.zip
+
+# Raw datasets
+dataset/external/
+
+# Generated datasets
+dataset/master/
+dataset/unified/
+dataset/processed/
+dataset/ai_ready/
+
+# Reports
+reports/
+
+# Logs
+*.log

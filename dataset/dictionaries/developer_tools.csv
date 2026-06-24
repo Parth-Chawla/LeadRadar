@@ -1,0 +1,35 @@
+technology,frequency
+Docker,29219
+npm,26866
+Pip,17561
+Homebrew,12081
+Make,11259
+Vite,10804
+Kubernetes,10503
+Yarn,10209
+Webpack,9970
+NuGet,8703
+Maven (build tool),8435
+Visual Studio Solution,8315
+Gradle,8310
+MSBuild,5973
+Terraform,5754
+APT,5669
+pnpm,4836
+Composer,4767
+Chocolatey,4746
+Ansible,4272
+Pacman,3702
+Unity 3D,3179
+Podman,2682
+Godot,2363
+Ninja,2212
+Bun,2050
+Google Test,1678
+Unreal Engine,1639
+Ant,1539
+Nix,1450
+Dagger,635
+Puppet,629
+Pulumi,495
+Chef,399

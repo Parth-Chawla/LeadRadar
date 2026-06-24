@@ -1,0 +1,1313 @@
+technology,frequency
+Python,797892
+JavaScript,797379
+Java,352962
+C++,265123
+C#,216076
+TypeScript,213995
+PHP,200145
+C,199261
+HTML,154336
+Go,140336
+Jupyter Notebook,135618
+Shell,129672
+Ruby,114759
+Objective-C,81083
+CSS,72492
+Swift,70404
+Rust,70111
+Kotlin,54227
+Dart,46433
+R,42645
+HTML/CSS,39909
+Bash/Shell (all shells),38408
+Lua,36311
+Vue,35736
+MATLAB,33591
+SQL,30916
+PowerShell,26489
+Scala,25379
+Perl,19049
+Haskell,18574
+TeX,18262
+Clojure,16173
+Assembly,16019
+Dockerfile,14214
+Julia,13932
+Vim Script,13332
+Elixir,13050
+Makefile,12624
+CoffeeScript,12064
+Emacs Lisp,11866
+HCL,9686
+Groovy,8943
+OCaml,7912
+Pascal,7878
+SCSS,7870
+Solidity,7419
+Erlang,6963
+GDScript,6602
+Arduino,5714
+Verilog,5472
+Batchfile,5320
+Common Lisp,5098
+Fortran,5072
+F#,4634
+CMake,4334
+ActionScript,3762
+Haxe,3640
+Elm,3326
+Svelte,3318
+Nim,3248
+VBA,3131
+VHDL,2870
+Crystal,2548
+Visual Basic (.Net),2516
+QML,2382
+D,2382
+ShaderLab,2338
+Apex,2298
+Nix,2258
+Cuda,2202
+Jinja,2200
+GLSL,2178
+Processing,2166
+Visual Basic,2116
+TSQL,2104
+AutoHotkey,2070
+Zig,2042
+PureScript,2042
+XSLT,2000
+Scheme,1896
+Roff,1864
+"Management, Manufacturing",1861
+PLpgSQL,1768
+Eagle,1726
+Racket,1708
+Ada,1692
+Smarty,1672
+SourcePawn,1598
+Logos,1518
+Mathematica,1492
+Prolog,1451
+Puppet,1414
+Tcl,1402
+Objective-C++,1386
+OpenSCAD,1356
+ASL,1294
+Rich Text Format,1286
+Delphi,1275
+"Business Development, Sales",1260
+SystemVerilog,1236
+Information Technology,1227
+Healthcare Professional,1179
+OTHR,1171
+Coq,1154
+"Engineering, Information Technology",1136
+Vala,1088
+EJS,1066
+Smalltalk,1050
+Visual Basic .NET,1026
+Max,984
+MicroPython,956
+PLSQL,920
+Lisp,907
+Less,882
+AppleScript,876
+ColdFusion,856
+Blade,830
+HLSL,788
+KiCad Layout,780
+PostScript,744
+Agda,726
+ASP,664
+G-code,660
+Starlark,658
+Stata,648
+Game Maker Language,648
+1C Enterprise,646
+Reason,624
+Mustache,606
+SuperCollider,580
+AutoIt,578
+Idris,576
+Handlebars,566
+"Accounting, Finance",551
+OpenEdge ABL,550
+Pawn,538
+WebAssembly,518
+Hack,506
+Astro,492
+Forth,490
+Standard ML,486
+ReScript,482
+SQF,478
+ABAP,468
+Raku,462
+Cobol,457
+Nextflow,420
+Lean,418
+Liquid,416
+SaltStack,416
+Nunjucks,410
+V,408
+Yacc,398
+Nginx,390
+BitBake,390
+LabVIEW,382
+FreeMarker,372
+Smali,372
+"Finance, Sales",370
+ApacheConf,358
+Cython,358
+Gherkin,352
+Perl 6,348
+Bicep,344
+Pug,340
+Twig,334
+LiveScript,332
+Modelica,322
+Administration,320
+mcfunction,320
+M4,314
+Awk,312
+MQL5,298
+"Information Technology, Project Management",296
+Markdown,294
+Inno Setup,294
+Stylus,284
+Objective-J,274
+"ANLS, Information Technology, RSCH",273
+Human Resources,272
+DM,272
+SQLPL,272
+XQuery,272
+xBase,272
+LLVM,264
+YARA,262
+AGS Script,256
+PureBasic,254
+Ren'Py,248
+"MRKT, Sales",247
+SAS,242
+NSIS,240
+Groff,236
+Pure Data,234
+ANTLR,230
+Jsonnet,228
+VBScript,226
+AMPL,226
+GAP,224
+LGL,216
+IDL,216
+"Art, Design, Information Technology",213
+Engineering,213
+Cairo,212
+ZenScript,208
+ASP.NET,204
+Brightscript,204
+Component Pascal,204
+Gnuplot,202
+Protocol Buffer,200
+Sass,198
+Sales,196
+"MRKT, PR, WRT",188
+nesC,186
+Zephyr,184
+Squirrel,182
+RobotFramework,180
+"ADVR, Business Development, Sales",174
+TLA,168
+Xtend,164
+MAXScript,164
+"Education, Training",161
+Zeek,158
+YAML,154
+XML,154
+Brainfuck,152
+COBOL,152
+MoonScript,150
+BASIC,148
+Quality Assurance,147
+P4,144
+M,144
+Bikeshed,142
+DIGITAL Command Language,142
+Move,138
+SWIG,136
+AngelScript,134
+Motoko,130
+Pony,128
+KakouneScript,128
+Lex,126
+MQL4,126
+Papyrus,126
+Open Policy Agent,124
+CartoCSS,122
+q,122
+Accounting,119
+Vim Snippet,116
+UnrealScript,116
+FreeBasic,114
+Rebol,114
+SMT,112
+Xojo,112
+Dhall,108
+Web Ontology Language,106
+Bro,106
+GSC,106
+GCC Machine Description,104
+Red,102
+Common Workflow Language,102
+Stan,102
+Isabelle,102
+wdl,100
+RAML,98
+Meson,98
+CUST,94
+Rascal,94
+"Management, Sales",92
+Gosu,92
+Lasso,92
+Scilab,92
+Adblock Filter List,90
+Fennel,90
+Classic ASP,88
+VCL,88
+LilyPond,88
+LookML,88
+QMake,86
+Hy,86
+POV-Ray SDL,84
+Ballerina,84
+AL,82
+Monkey C,82
+Visual Basic 6.0,80
+APL,80
+Modula-2,80
+"MRKT, PRDM",78
+Finance,77
+DTrace,76
+NetLogo,76
+Ceylon,76
+Bluespec,74
+CUE,74
+Sage,72
+API Blueprint,72
+Haml,70
+Thrift,70
+Management,68
+"Information Technology, Management, OTHR",68
+Mercury,68
+CodeQL,68
+JetBrains MPS,68
+NASL,66
+NCL,66
+Odin,66
+J,66
+Manufacturing,65
+"PRCH, SUPL",65
+Io,64
+NewLisp,64
+Cirru,64
+Nasal,64
+MRKT,62
+HolyC,62
+GAMS,62
+Propeller Spin,60
+ZIL,58
+F*,58
+Eiffel,58
+sed,56
+LSL,56
+ImageJ Macro,56
+ooc,54
+ATS,54
+Faust,54
+Project Management,52
+BlitzBasic,52
+Slim,52
+Terra,52
+Gleam,52
+Janet,52
+CLIPS,52
+Mako,50
+Cadence,48
+Alloy,48
+Slash,46
+OpenQASM,46
+Uno,46
+Monkey,46
+GENB,45
+"Consulting, Information Technology, Sales",45
+Arc,44
+Limbo,44
+Beef,44
+RouterOS Script,42
+REXX,42
+Frege,40
+Csound Document,40
+JSON,38
+Inform 7,38
+EmberScript,38
+Boo,38
+mIRC Script,38
+Futhark,38
+YASnippet,36
+JSONiq,36
+ChucK,36
+RPC,36
+Metal,36
+DCPU-16 ASM,36
+Factor,36
+Parrot,36
+CAP CDS,36
+ZAP,36
+Graphviz (DOT),36
+Grammatical Framework,34
+Cap'n Proto,34
+XS,34
+PigLatin,34
+ObjectScript,34
+"CUST, GENB, Sales",33
+Nemerle,32
+Q#,32
+Vyper,32
+XC,32
+Opa,32
+REALbasic,30
+4D,30
+"CUST, Sales",29
+Kaitai Struct,28
+Nu,28
+MLIR,28
+DataWeave,28
+PicoLisp,28
+hoon,28
+NWScript,28
+XProc,28
+Chapel,28
+"Consulting, Engineering, Information Technology",26
+"Engineering, Manufacturing",26
+Mask,26
+BlitzMax,26
+IGOR Pro,26
+Pep8,26
+Diff,26
+Business Development,25
+Education,24
+Shen,24
+Dylan,24
+Witcher Script,24
+LOLCODE,24
+HyPhy,24
+Fantom,24
+Turing,24
+Clarion,24
+PowerBuilder,24
+"Information Technology, MRKT",23
+"Administration, Healthcare Professional",23
+"Business Development, GENB, Sales",22
+Design,22
+"RSCH, SCI",22
+"Consulting, GENB, STRA",22
+Macaulay2,22
+Mirah,22
+kvlang,22
+RenderScript,22
+E,22
+Logtalk,22
+Zephir,22
+"Engineering, Project Management",21
+Cycript,20
+PEG.js,20
+SRecode Template,20
+NetLinx,20
+Imba,20
+Dafny,20
+Glyph,20
+"ANLS, Accounting, Finance",18
+"Business Development, CUST, Sales",18
+RMarkdown,18
+Latte,18
+Cypher,18
+Pike,18
+Clarity,18
+RPGLE,18
+Euphoria,18
+Clean,18
+"Information Technology, OTHR",17
+ANLS,17
+RSCH,17
+"Business Development, Information Technology, OTHR",17
+"Consulting, Engineering, Project Management",16
+"Information Technology, PRDM, Project Management",16
+"DIST, Management, SUPL",16
+Fluent,16
+PogoScript,16
+jq,16
+UrWeb,16
+CWeb,16
+LigoLANG,16
+Cool,16
+Procfile,16
+CSON,16
+"Design, Engineering",15
+SUPL,15
+"Consulting, Design, Engineering",15
+"OTHR, Project Management, STRA",15
+"GENB, Healthcare Professional, OTHR",15
+"Business Development, MRKT, Sales",14
+"ANLS, Information Technology, STRA",14
+Oz,14
+eC,14
+LFE,14
+Modula-3,14
+AspectJ,14
+Singularity,14
+Csound,14
+MTML,14
+GDB,14
+"Business Development, Consulting, Sales",13
+Consulting,13
+"Accounting, Administration, Finance",13
+"Administration, GENB, Management",12
+"Consulting, Information Technology",12
+"Engineering, Finance, Information Technology",12
+PRDM,12
+"Consulting, Engineering",12
+"ANLS, Finance",12
+"Business Development, Information Technology, Sales",12
+"Manufacturing, OTHR",12
+"Business Development, Engineering, MRKT",12
+DenizenScript,12
+Slice,12
+Volt,12
+Mermaid,12
+FLUX,12
+ECL,12
+Dogescript,12
+Kit,12
+"Art, Design",11
+"Design, Engineering, Information Technology",11
+"ANLS, Information Technology",11
+"Administration, CUST",11
+"Healthcare Professional, OTHR",11
+"Business Development, GENB, Management",10
+"CUST, Information Technology",10
+"Business Development, Management, Sales",10
+"Engineering, Information Technology, OTHR",10
+"Human Resources, Information Technology",10
+Gettext Catalog,10
+Bison,10
+Jasmin,10
+Portugol,10
+Nearley,10
+Berry,10
+BrighterScript,10
+Oxygene,10
+Promela,10
+HiveQL,10
+Marko,10
+reStructuredText,10
+GAML,10
+Xonsh,10
+"CUST, OTHR, Sales",9
+"Engineering, Manufacturing, Project Management",9
+"Accounting, Finance, Management",9
+SCI,9
+"Business Development, Finance, Sales",9
+"Engineering, Manufacturing, PROD",9
+"Management, Manufacturing, PROD",9
+"Design, Engineering, Manufacturing",9
+"Business Development, OTHR, Sales",9
+PROD,8
+"Finance, Information Technology",8
+STRA,8
+DIST,8
+"Healthcare Professional, Management",8
+"Administration, Education",8
+"GENB, Management, STRA",8
+"Engineering, Information Technology, Quality Assurance",8
+"Management, PRDM, Project Management",8
+"ADVR, MRKT, PR",8
+"Engineering, Information Technology, SCI",8
+wisp,8
+Ragel,8
+Qt Script,8
+Fancy,8
+AIDL,8
+Text,8
+mupad,8
+PDDL,8
+Harbour,8
+StringTemplate,8
+Self,8
+Ring,8
+Riot,8
+"Administration, Human Resources",7
+"Administration, LGL",7
+"Engineering, Quality Assurance",7
+"ANLS, RSCH",7
+"ADVR, MRKT",7
+"Engineering, OTHR",7
+"CUST, OTHR",7
+"MRKT, PR",7
+"Business Development, Finance, Management",7
+"Consulting, Engineering, SCI",7
+"Finance, OTHR",6
+"Information Technology, Management",6
+"ANLS, STRA",6
+"Engineering, Management, Manufacturing",6
+"Engineering, Management",6
+"Information Technology, PRDM",6
+WRT,6
+"Administration, CUST, Sales",6
+"Human Resources, Management",6
+"CUST, Management, Training",6
+"Art, Design, Engineering",6
+"Manufacturing, PROD",6
+SVG,6
+Org,6
+Boogie,6
+Antlers,6
+Genshi,6
+WebIDL,6
+Augeas,6
+Csound Score,6
+Zimpl,6
+Altium Designer,6
+Mint,6
+Tea,6
+Ink,6
+Genero Forms,6
+Golo,6
+"Management, Project Management",5
+"Management, OTHR",5
+Art,5
+"Consulting, LGL, STRA",5
+"Project Management, STRA",5
+"CUST, Management, Sales",5
+"Healthcare Professional, SCI",5
+"ANLS, Engineering, Information Technology",5
+ADVR,5
+"Engineering, Manufacturing, Quality Assurance",5
+"ANLS, Information Technology, OTHR",5
+"Accounting, Finance, OTHR",5
+"CUST, Healthcare Professional",5
+"ANLS, STRA, SUPL",5
+"Manufacturing, PROD, SCI",5
+"Engineering, Manufacturing, PRDM",5
+"Design, Engineering, OTHR",5
+"Administration, Information Technology",5
+"Information Technology, Management, Project Management",5
+"Administration, Finance",5
+"PROD, Quality Assurance, SUPL",5
+"Engineering, Information Technology, Project Management",5
+"Design, Engineering, Project Management",5
+"Accounting, Finance, Information Technology",5
+PRCH,5
+"GENB, OTHR",5
+"Administration, Human Resources, Project Management",5
+"ANLS, Finance, Information Technology",4
+"Management, STRA",4
+"ADVR, ANLS, MRKT",4
+"Accounting, Finance, LGL",4
+"Administration, Healthcare Professional, Management",4
+"Management, Project Management, STRA",4
+"Administration, CUST, Human Resources",4
+"Human Resources, Manufacturing",4
+"Administration, CUST, PR",4
+"Engineering, Manufacturing, SUPL",4
+"Business Development, CUST, Management",4
+"Accounting, Finance, GENB",4
+"Accounting, CUST, Finance",4
+"Design, Information Technology",4
+"Engineering, Management, Project Management",4
+"Accounting, Finance, STRA",4
+"Business Development, MRKT, PRDM",4
+"Management, Manufacturing, Project Management",4
+"Business Development, Information Technology",4
+"OTHR, Project Management",4
+"ANLS, MRKT",4
+"DIST, Manufacturing, SUPL",4
+"MRKT, PR, Sales",4
+"Administration, MRKT, Sales",4
+"Accounting, Consulting, Finance",4
+"Accounting, CUST",4
+"Business Development, Project Management, Sales",4
+"Accounting, Administration",4
+"Engineering, Project Management, STRA",4
+"Engineering, Information Technology, RSCH",4
+"ANLS, OTHR, WRT",4
+"Art, CUST, Management",4
+"Accounting, Management",4
+"Art, Design, Project Management",4
+"Administration, CUST, GENB",4
+"Administration, RSCH",4
+"Business Development, LGL, MRKT",4
+AsciiDoc,4
+PlantUML,4
+just,4
+INI,4
+SmPL,4
+X10,4
+Befunge,4
+Asymptote,4
+Charity,4
+Filebench WML,4
+Elvish,4
+KRL,4
+Click,4
+Smithy,4
+Redcode,4
+Nit,4
+RUNOFF,4
+Pan,4
+Wollok,4
+"MRKT, STRA, Sales",3
+"Engineering, Manufacturing, RSCH",3
+"CUST, Finance, Sales",3
+"Administration, GENB",3
+"Art, Design, PROD",3
+"ADVR, Art, MRKT",3
+"Administration, Management",3
+"CUST, Finance",3
+"Healthcare Professional, Information Technology",3
+"ANLS, OTHR",3
+"Business Development, Consulting",3
+"Information Technology, Manufacturing",3
+"ANLS, Business Development, Finance",3
+"Consulting, Engineering, Quality Assurance",3
+"Administration, Management, Project Management",3
+"Engineering, Information Technology, Management",3
+"Business Development, Engineering, Sales",3
+"Finance, Management",3
+"Administration, GENB, OTHR",3
+"Business Development, Human Resources, Sales",3
+"Business Development, Manufacturing, Sales",3
+"Engineering, Sales",3
+"Information Technology, SUPL",3
+"Engineering, Manufacturing, OTHR",3
+"Business Development, Information Technology, Project Management",3
+"Administration, Business Development, Sales",3
+"Consulting, LGL",3
+"Engineering, RSCH, SCI",3
+"Accounting, Human Resources",3
+"Accounting, Finance, Manufacturing",3
+"CUST, Information Technology, RSCH",3
+"Business Development, SUPL, Sales",3
+"Manufacturing, PRDM, PROD",3
+"ANLS, CUST, Information Technology",3
+"Administration, OTHR",3
+"Manufacturing, OTHR, SUPL",3
+"ANLS, RSCH, WRT",3
+"Engineering, RSCH",3
+"Engineering, Information Technology, STRA",3
+"CUST, Engineering, Information Technology",3
+"MRKT, PRDM, Sales",3
+"Management, PROD",3
+"Business Development, Management",3
+"Education, RSCH, SCI",3
+"Business Development, Education, MRKT",3
+"Engineering, Information Technology, PROD",3
+"GENB, Management",3
+"Administration, OTHR, Project Management",3
+"Management, Manufacturing, Quality Assurance",3
+"Consulting, SCI",3
+"Business Development, Information Technology, MRKT",3
+"Business Development, CUST, OTHR",3
+"GENB, LGL",3
+"Administration, LGL, Management",2
+"Consulting, Finance, STRA",2
+"Design, Project Management, STRA",2
+"CUST, GENB, Human Resources",2
+"MRKT, Project Management, STRA",2
+"Administration, Business Development, Project Management",2
+"Consulting, Finance, Information Technology",2
+"Design, Engineering, Management",2
+"Business Development, Information Technology, Quality Assurance",2
+"ANLS, Administration",2
+"Engineering, GENB, Project Management",2
+"Information Technology, Sales",2
+"MRKT, Management, Sales",2
+"Administration, Business Development, CUST",2
+"Information Technology, Quality Assurance",2
+"Healthcare Professional, Information Technology, OTHR",2
+"ANLS, Finance, Project Management",2
+"Accounting, Finance, Sales",2
+"ANLS, Accounting, OTHR",2
+"Administration, Project Management, RSCH",2
+"Art, Design, MRKT",2
+"Engineering, OTHR, Project Management",2
+"CUST, Human Resources, MRKT",2
+"DIST, Management",2
+"PRCH, STRA, SUPL",2
+"Administration, Consulting, Information Technology",2
+"ANLS, SUPL",2
+"Manufacturing, SCI",2
+"Management, PRCH, SUPL",2
+"Project Management, RSCH",2
+"Human Resources, Project Management",2
+"GENB, OTHR, Project Management",2
+"Consulting, Project Management, STRA",2
+"Information Technology, Project Management, Quality Assurance",2
+"Human Resources, STRA",2
+"Accounting, Administration, Consulting",2
+"Business Development, Human Resources",2
+"Administration, CUST, Healthcare Professional",2
+"CUST, PR",2
+"ADVR, MRKT, WRT",2
+"Engineering, Project Management, Quality Assurance",2
+"Administration, Business Development, Management",2
+"CUST, MRKT, Management",2
+"Engineering, Information Technology, MRKT",2
+"CUST, Healthcare Professional, OTHR",2
+"ANLS, Human Resources",2
+"Manufacturing, Quality Assurance",2
+"Education, OTHR, Training",2
+"Art, MRKT, PROD",2
+"Administration, Manufacturing",2
+"Business Development, Information Technology, STRA",2
+"Administration, WRT",2
+"ANLS, Administration, Finance",2
+"Business Development, Project Management, STRA",2
+"Consulting, Finance",2
+"GENB, Human Resources",2
+"Engineering, Information Technology, SUPL",2
+"Business Development, STRA",2
+"OTHR, RSCH, SCI",2
+"Administration, CUST, Information Technology",2
+"ANLS, Accounting, Administration",2
+"Engineering, Information Technology, Manufacturing",2
+"Manufacturing, SUPL",2
+"CUST, MRKT, STRA",2
+"Consulting, LGL, Management",2
+"Art, PROD",2
+"Finance, Manufacturing",2
+"Education, Management",2
+"CUST, Management, Quality Assurance",2
+"Administration, CUST, Finance",2
+"PRCH, STRA",2
+"Accounting, Finance, Quality Assurance",2
+"Engineering, OTHR, PROD",2
+"DIST, Manufacturing, PROD",2
+"ADVR, CUST, Sales",2
+"DIST, PRCH, SUPL",2
+"ANLS, Consulting",2
+"CUST, MRKT, Sales",2
+"Management, Manufacturing, SUPL",2
+"Administration, Information Technology, MRKT",2
+"OTHR, Sales",2
+"Information Technology, Manufacturing, OTHR",2
+"Quality Assurance, RSCH, SCI",2
+"ADVR, Administration, MRKT",2
+"ADVR, MRKT, PRDM",2
+"PR, WRT",2
+"DIST, Engineering, SUPL",2
+"Engineering, STRA",2
+"Accounting, Administration, Business Development",2
+"Management, SCI",2
+"ANLS, MRKT, STRA",2
+"Finance, STRA",2
+"Manufacturing, PROD, Quality Assurance",2
+"CUST, Management",2
+"CUST, Finance, GENB",2
+"Engineering, PRDM",2
+"Finance, Management, Sales",2
+"Design, Management, Project Management",2
+"Human Resources, Sales",2
+"Administration, PRCH, SUPL",2
+"Design, Engineering, STRA",2
+"Administration, CUST, OTHR",2
+"ANLS, Business Development, STRA",2
+"ANLS, Project Management, RSCH",2
+"Administration, Human Resources, Management",2
+"Business Development, Management, STRA",2
+"Accounting, Consulting",2
+"Accounting, Business Development, Finance",2
+"ANLS, Finance, RSCH",2
+"Administration, CUST, Management",2
+"Accounting, Engineering, Finance",2
+"Administration, Human Resources, MRKT",2
+"CUST, Consulting, Sales",2
+"CUST, Project Management, Sales",2
+"OTHR, PROD, Quality Assurance",2
+"Manufacturing, OTHR, PROD",2
+"Business Development, Engineering, Information Technology",2
+"Business Development, Education, Engineering",2
+"Business Development, Education, Human Resources",2
+"Engineering, GENB, Information Technology",2
+"PRDM, Project Management",2
+"CUST, Management, Manufacturing",2
+"GENB, Human Resources, OTHR",2
+"Consulting, Information Technology, OTHR",2
+"Finance, LGL",2
+"Administration, Healthcare Professional, OTHR",2
+"DIST, SUPL",2
+"Business Development, Consulting, Finance",2
+"Healthcare Professional, LGL",2
+"MRKT, Manufacturing",2
+"Management, Training",2
+"Administration, GENB, Project Management",2
+"Consulting, Project Management, Training",2
+"Accounting, LGL",2
+"OTHR, SCI",2
+"Business Development, Healthcare Professional, Project Management",2
+"GENB, Sales",2
+"ANLS, Design, Information Technology",2
+"RSCH, SCI, STRA",2
+"Human Resources, Project Management, STRA",2
+"GENB, LGL, OTHR",2
+"Administration, Business Development, STRA",2
+"CUST, Human Resources, OTHR",2
+"Consulting, Finance, Sales",2
+"Business Development, Healthcare Professional, Sales",2
+"Management, SUPL",2
+"Engineering, Finance",2
+"Art, GENB, Management",2
+"DIST, GENB, SUPL",2
+"Business Development, CUST, Consulting",2
+Wren,2
+Wikitext,2
+LoomScript,2
+Earthly,2
+EQ,2
+Sieve,2
+Edje Data Collection,2
+Rouge,2
+Ox,2
+Velocity Template Language,2
+Unity3D Asset,2
+Gradle,2
+KiCad Schematic,2
+Ioke,2
+Omgrofl,2
+XPages,2
+TXL,2
+Jolie,2
+ABNF,2
+Windows Registry Entries,2
+Moocode,2
+Opal,2
+TI Program,2
+desktop,2
+Quake,2
+TOML,2
+"Business Development, Finance, Project Management",1
+"Finance, Project Management, Sales",1
+"ADVR, MRKT, STRA",1
+"ANLS, MRKT, Sales",1
+"Management, STRA, Sales",1
+"OTHR, RSCH",1
+"Accounting, MRKT, Sales",1
+"Consulting, Information Technology, Project Management",1
+"CUST, GENB, OTHR",1
+"Administration, LGL, PR",1
+"Finance, Management, Project Management",1
+"Administration, OTHR, RSCH",1
+"Engineering, Human Resources, SUPL",1
+"Design, PRCH, STRA",1
+"CUST, Finance, Management",1
+"DIST, PRDM, SUPL",1
+"MRKT, PRDM, STRA",1
+"CUST, OTHR, PROD",1
+"Business Development, CUST, STRA",1
+"ANLS, Information Technology, Quality Assurance",1
+"Engineering, Healthcare Professional, Information Technology",1
+"Engineering, MRKT, PRDM",1
+"Healthcare Professional, LGL, Sales",1
+"Accounting, GENB, LGL",1
+"Accounting, Human Resources, Management",1
+"Project Management, STRA, WRT",1
+"LGL, WRT",1
+"MRKT, Project Management",1
+"ANLS, Administration, PRDM",1
+"Business Development, Information Technology, PRDM",1
+"Engineering, Project Management, Sales",1
+"GENB, Human Resources, Management",1
+"ANLS, Quality Assurance, RSCH",1
+"Management, Project Management, SUPL",1
+"LGL, Quality Assurance, SCI",1
+"Business Development, Management, Project Management",1
+"MRKT, Sales, WRT",1
+"Design, Project Management",1
+"Information Technology, Management, STRA",1
+"CUST, Engineering, Project Management",1
+"Administration, CUST, PRCH",1
+"CUST, Engineering",1
+"Human Resources, Information Technology, Management",1
+"Administration, Project Management, STRA",1
+"Project Management, Sales",1
+"MRKT, Management, OTHR",1
+"Education, Sales",1
+"Finance, STRA, SUPL",1
+"ANLS, Consulting, Sales",1
+"PROD, Project Management",1
+"MRKT, STRA",1
+"Information Technology, Training",1
+"Management, Manufacturing, Sales",1
+"Business Development, PRCH, Sales",1
+"ANLS, PRDM, STRA",1
+"CUST, LGL, PR",1
+"Accounting, Management, Sales",1
+"MRKT, SUPL, WRT",1
+"ANLS, PR, WRT",1
+"DIST, Engineering, Information Technology",1
+"Information Technology, Project Management, STRA",1
+"ANLS, Business Development, MRKT",1
+"GENB, OTHR, PROD",1
+"Engineering, Finance, Manufacturing",1
+"Management, Project Management, Quality Assurance",1
+"ANLS, Management, STRA",1
+"ADVR, Art, WRT",1
+"ANLS, Information Technology, SCI",1
+"Management, SCI, STRA",1
+"Business Development, WRT",1
+"MRKT, Manufacturing, Sales",1
+"Administration, Healthcare Professional, RSCH",1
+"DIST, Project Management, SUPL",1
+"Accounting, Project Management, STRA",1
+"ANLS, MRKT, RSCH",1
+"Administration, Consulting, Project Management",1
+"Administration, Engineering, Project Management",1
+"Consulting, Healthcare Professional, Project Management",1
+"OTHR, PRDM",1
+"Accounting, Manufacturing",1
+"Manufacturing, PRCH, STRA",1
+"Consulting, Information Technology, SUPL",1
+"Quality Assurance, STRA, SUPL",1
+"Manufacturing, RSCH, SCI",1
+"Consulting, STRA, SUPL",1
+"Manufacturing, Project Management, Training",1
+"Consulting, Project Management",1
+"Healthcare Professional, PR",1
+"Sales, Training",1
+"ADVR, Design, Engineering",1
+"Manufacturing, Quality Assurance, RSCH",1
+"Design, Information Technology, OTHR",1
+"Design, PROD, Project Management",1
+"Manufacturing, Quality Assurance, SCI",1
+"Accounting, Business Development, Project Management",1
+"ANLS, LGL, OTHR",1
+"Accounting, Administration, CUST",1
+"Art, Business Development, Information Technology",1
+"Engineering, Management, SUPL",1
+"ANLS, Consulting, Finance",1
+"Administration, Design, Project Management",1
+"Engineering, Management, PRCH",1
+"Manufacturing, PRCH",1
+"Administration, Art, Sales",1
+"Management, Manufacturing, OTHR",1
+"Human Resources, PR, STRA",1
+"CUST, OTHR, SCI",1
+"ANLS, Business Development",1
+"CUST, Design, Sales",1
+"ANLS, RSCH, SCI",1
+"Administration, PROD, SUPL",1
+"CUST, OTHR, Quality Assurance",1
+"ADVR, MRKT, Management",1
+"SCI, SUPL",1
+"Management, RSCH, STRA",1
+"Design, Management",1
+"GENB, RSCH",1
+"Accounting, Information Technology",1
+"CUST, Information Technology, Quality Assurance",1
+"CUST, Consulting, LGL",1
+"Administration, Engineering, STRA",1
+"Accounting, Education, Finance",1
+"Consulting, Management, Manufacturing",1
+"STRA, SUPL",1
+"Accounting, GENB, OTHR",1
+"Engineering, PR, Project Management",1
+"Human Resources, Training",1
+"Administration, Manufacturing, OTHR",1
+"ADVR, Human Resources, MRKT",1
+"CUST, STRA, Sales",1
+"LGL, STRA",1
+"Finance, Manufacturing, SUPL",1
+"Business Development, Management, WRT",1
+"PR, Project Management, WRT",1
+"Business Development, DIST, Management",1
+"Administration, Information Technology, Management",1
+"Administration, LGL, MRKT",1
+"Business Development, Human Resources, OTHR",1
+"LGL, OTHR, STRA",1
+"LGL, OTHR",1
+"STRA, Sales",1
+"Accounting, Administration, Management",1
+"ADVR, Art, Information Technology",1
+"ANLS, OTHR, PRDM",1
+"ADVR, Administration, Business Development",1
+"Finance, Information Technology, Project Management",1
+"Human Resources, MRKT, Sales",1
+"Accounting, Management, STRA",1
+"Education, Human Resources, Project Management",1
+"PROD, RSCH, SCI",1
+"Information Technology, STRA",1
+"Administration, Healthcare Professional, LGL",1
+"Design, STRA",1
+"CUST, LGL",1
+"Information Technology, WRT",1
+"Manufacturing, STRA, SUPL",1
+"OTHR, STRA",1
+"ANLS, Consulting, Engineering",1
+"DIST, Quality Assurance",1
+"Consulting, Human Resources",1
+"Accounting, Administration, Sales",1
+"Accounting, Administration, GENB",1
+"Manufacturing, RSCH",1
+"GENB, MRKT, OTHR",1
+"CUST, OTHR, Training",1
+"OTHR, PR, WRT",1
+"Design, Education, Information Technology",1
+"PRDM, RSCH",1
+"Design, MRKT",1
+"Business Development, Manufacturing, Quality Assurance",1
+"Engineering, Management, STRA",1
+"Consulting, RSCH, SCI",1
+"ANLS, DIST, SUPL",1
+"Administration, LGL, WRT",1
+"Consulting, Finance, GENB",1
+"ANLS, Consulting, Information Technology",1
+"CUST, Consulting, Information Technology",1
+Training,1
+"CUST, Healthcare Professional, Management",1
+"Healthcare Professional, Information Technology, Project Management",1
+"ANLS, MRKT, Project Management",1
+"Administration, Management, Quality Assurance",1
+"Accounting, Consulting, Project Management",1
+"Business Development, Consulting, Human Resources",1
+"Information Technology, SCI",1
+"ANLS, Administration, CUST",1
+"LGL, SUPL",1
+"CUST, SUPL, Sales",1
+"Consulting, Finance, Project Management",1
+"CUST, Consulting, Human Resources",1
+"Art, PROD, WRT",1
+"CUST, Management, PRDM",1
+"PROD, STRA, WRT",1
+"Healthcare Professional, RSCH, SCI",1
+"DIST, GENB, Management",1
+"Business Development, Finance, RSCH",1
+"Education, OTHR",1
+"Administration, Education, OTHR",1
+"MRKT, PRDM, PROD",1
+"CUST, DIST, Manufacturing",1
+"Consulting, Healthcare Professional",1
+"Management, OTHR, Quality Assurance",1
+"RSCH, STRA, WRT",1
+"Engineering, Project Management, RSCH",1
+"Finance, Management, STRA",1
+"Manufacturing, Project Management, SUPL",1
+"Administration, Management, OTHR",1
+"ANLS, PR, RSCH",1
+"Design, PRDM, PROD",1
+"Consulting, OTHR, SCI",1
+"Administration, Management, SUPL",1
+"Information Technology, PRCH, SUPL",1
+"Information Technology, MRKT, Management",1
+"MRKT, PR, PROD",1
+"Administration, Information Technology, Sales",1
+"Engineering, Human Resources, Information Technology",1
+"Information Technology, Project Management, WRT",1
+"MRKT, PR, Project Management",1
+"Information Technology, RSCH",1
+"Project Management, SUPL",1
+"CUST, OTHR, PR",1
+"Accounting, Finance, Human Resources",1
+"LGL, PR",1
+"CUST, GENB",1
+"Information Technology, PRDM, STRA",1
+"Accounting, CUST, Information Technology",1
+"ADVR, DIST, Sales",1
+"GENB, LGL, STRA",1
+"ANLS, Accounting, PR",1
+"ANLS, Consulting, GENB",1
+"Administration, Finance, Management",1
+"ANLS, Engineering, Manufacturing",1
+"Administration, Project Management, WRT",1
+"Business Development, MRKT",1
+"Education, SCI",1
+"Accounting, Administration, Project Management",1
+"Education, Healthcare Professional, RSCH",1
+"Engineering, Finance, SCI",1
+"Administration, Business Development, Information Technology",1
+"Consulting, GENB, Information Technology",1
+"Administration, Engineering",1
+"DIST, Engineering, Manufacturing",1
+"Business Development, CUST, Engineering",1
+"Consulting, Design, Information Technology",1
+"ANLS, Art, Information Technology",1
+"Design, Manufacturing, Project Management",1
+"Administration, Project Management",1
+"Engineering, PROD, Quality Assurance",1
+"Administration, Information Technology, Quality Assurance",1
+"Finance, Information Technology, PRDM",1
+"ANLS, Accounting",1
+"GENB, Management, PRCH",1
+"GENB, Manufacturing, OTHR",1
+"Business Development, RSCH, Sales",1
+"Consulting, OTHR",1
+"Healthcare Professional, RSCH",1
+"CUST, STRA",1
+"Consulting, Quality Assurance",1
+"Education, WRT",1
+"Finance, Quality Assurance",1
+"MRKT, RSCH, WRT",1
+"ADVR, Project Management, Sales",1
+"ANLS, Information Technology, Management",1
+"Art, MRKT, Sales",1
+"Art, Engineering, Information Technology",1
+"Education, RSCH",1
+"Education, Engineering, RSCH",1
+"Business Development, Consulting, Education",1
+"Manufacturing, PROD, SUPL",1
+"Information Technology, RSCH, SCI",1
+"Business Development, Project Management, SCI",1
+"Consulting, Engineering, OTHR",1
+"Consulting, SUPL",1
+"Quality Assurance, SUPL",1
+"Administration, SCI, STRA",1
+"CUST, Consulting, Education",1
+"Administration, Business Development",1
+"ADVR, Sales",1
+"Accounting, CUST, Sales",1
+"Information Technology, MRKT, Sales",1
+"Management, Project Management, Sales",1
+"Education, Engineering, GENB",1
+"Art, PROD, Project Management",1
+"Design, Engineering, SCI",1
+"GENB, Management, Training",1
+"Information Technology, MRKT, Project Management",1
+"Business Development, CUST, Project Management",1
+"DIST, OTHR, SUPL",1
+"Finance, GENB, Information Technology",1
+"PRDM, Project Management, Quality Assurance",1
+"Engineering, Project Management, SUPL",1
+"Art, Management, Project Management",1
+"ANLS, Healthcare Professional, Human Resources",1
+"Design, Manufacturing",1
+"Accounting, Healthcare Professional",1
+"CUST, GENB, Information Technology",1
+"Information Technology, LGL, Training",1
+"CUST, PRDM",1
+"Art, WRT",1
+"PROD, Project Management, Quality Assurance",1
+"Project Management, STRA, Sales",1
+"CUST, Quality Assurance",1
+"Administration, PRDM, Project Management",1
+"LGL, Management, RSCH",1
+"Design, Engineering, RSCH",1
+"Art, Design, WRT",1
+"CUST, DIST, Sales",1
+"Management, RSCH, SCI",1
+"Administration, STRA",1
+"Consulting, Information Technology, Training",1
+"Project Management, RSCH, SCI",1
+"Business Development, Engineering, STRA",1
+"Quality Assurance, SCI",1
+"CUST, Quality Assurance, Sales",1
+"Information Technology, LGL, WRT",1
+"Engineering, Information Technology, PRDM",1
+"Business Development, STRA, Sales",1
+"Art, Project Management",1
+"Business Development, MRKT, PR",1
+"CUST, Management, Project Management",1
+"Accounting, GENB",1
+"Business Development, MRKT, SCI",1
+"Design, Information Technology, Sales",1
+"ADVR, MRKT, Sales",1
+"Accounting, Business Development, SUPL",1
+"ANLS, Accounting, Manufacturing",1
+"Information Technology, STRA, SUPL",1
+"Education, Finance, Project Management",1
+"GENB, Information Technology",1
+"CUST, Engineering, Manufacturing",1
+"Administration, GENB, Human Resources",1
+"OTHR, Project Management, Sales",1
+"Education, Engineering, Information Technology",1
+"CUST, GENB, STRA",1
+"Business Development, Finance, Human Resources",1
+"Administration, SUPL",1
+"Administration, Human Resources, LGL",1
+"Information Technology, Management, RSCH",1
+"Administration, LGL, RSCH",1
+"Administration, Consulting, GENB",1
+"Engineering, OTHR, Quality Assurance",1
+"Human Resources, OTHR",1
+"ANLS, Consulting, Project Management",1
+"Management, Sales, Training",1
+"Administration, CUST, Engineering",1
+"PR, RSCH, STRA",1
+"Administration, Human Resources, OTHR",1
+"Consulting, Management, Project Management",1
+"Finance, Project Management",1
+"Business Development, DIST, Sales",1
+"Information Technology, Manufacturing, Project Management",1
+"ANLS, Information Technology, MRKT",1
+"Design, Engineering, PRDM",1
+"Accounting, Information Technology, OTHR",1
+"Administration, Human Resources, Information Technology",1
+"Education, MRKT, OTHR",1
+"Administration, Human Resources, Sales",1
+"ANLS, Administration, Information Technology",1
+"Consulting, OTHR, Project Management",1
+"Management, Manufacturing, STRA",1
+"Manufacturing, PRDM, SUPL",1
+"ANLS, Healthcare Professional",1
+"ANLS, Information Technology, Training",1
+"CUST, Project Management",1
+"PRCH, Project Management, STRA",1
+"Administration, CUST, Education",1
+"CUST, PRDM, Quality Assurance",1
+"Engineering, MRKT, Sales",1
+"CUST, Information Technology, Project Management",1
+"Engineering, Manufacturing, STRA",1
+"CUST, Healthcare Professional, MRKT",1
+"Administration, Business Development, MRKT",1
+"Administration, Healthcare Professional, Sales",1
+"Management, OTHR, STRA",1
+"Accounting, Administration, Human Resources",1
+"Art, MRKT",1
+"PRCH, PROD, SUPL",1
+"Administration, Finance, Project Management",1
+"LGL, SCI",1
+"Accounting, Information Technology, LGL",1
+"Management, OTHR, PR",1
+"ADVR, Business Development",1
+"Accounting, OTHR",1
+"Engineering, PRCH, Project Management",1
+"LGL, Project Management, STRA",1
+"MRKT, WRT",1
+"MRKT, RSCH",1
+"Consulting, Training",1
+"ANLS, Manufacturing, SCI",1
+"Engineering, PRDM, Quality Assurance",1
+"DIST, PROD",1
+"Administration, Engineering, PROD",1
+"CUST, DIST, OTHR",1
+"Healthcare Professional, MRKT, Sales",1
+"Design, Management, Manufacturing",1
+"Administration, Project Management, SUPL",1
+"LGL, RSCH",1
+"ANLS, CUST, Finance",1
+"MRKT, PROD",1
+"CUST, SUPL",1
+"GENB, Project Management",1
+"DIST, PRCH",1
+"Education, Healthcare Professional, OTHR",1
+"Art, Education",1
+"Consulting, GENB, Manufacturing",1
+"GENB, Information Technology, Management",1
+"Consulting, Education",1
+"Administration, Education, PR",1
+"LGL, Management",1
+"ANLS, PRCH, SUPL",1
+"Education, Information Technology, Project Management",1
+"ANLS, RSCH, STRA",1
+"Administration, PRDM",1
+"Consulting, Engineering, Management",1
+"Consulting, Management",1
+"Design, Engineering, SUPL",1
+"GENB, STRA",1

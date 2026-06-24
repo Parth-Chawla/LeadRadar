@@ -1,0 +1,537 @@
+skill,frequency
+unknown,2768963
+javascript,834845
+python,828571
+java,371190
+c++,278932
+typescript,237139
+c#,232385
+c,211433
+php,211094
+html,154336
+go,148438
+jupyter notebook,135618
+shell,129672
+ruby,117905
+objective-c,82365
+rust,77667
+swift,73232
+css,72492
+html/css,71705
+sql,61590
+kotlin,59890
+bash/shell (all shells),58817
+dart,50026
+r,45237
+lua,40038
+matlab,35968
+vue,35736
+powershell,34816
+scala,26925
+perl,20530
+haskell,19766
+assembly,19251
+tex,18262
+clojure,16909
+julia,14615
+elixir,14292
+dockerfile,14214
+vim script,13332
+makefile,12624
+coffeescript,12064
+emacs lisp,11866
+groovy,10946
+hcl,9686
+ocaml,8369
+solidity,8062
+gdscript,8003
+pascal,7878
+scss,7870
+erlang,7484
+fortran,5736
+arduino,5714
+verilog,5472
+vba,5378
+batchfile,5320
+f#,5145
+common lisp,5098
+visual basic (.net),5014
+cmake,4334
+actionscript,3762
+information technology,3675
+haxe,3640
+nim,3457
+elm,3326
+svelte,3318
+vhdl,2870
+crystal,2800
+apex,2799
+zig,2708
+sales,2682
+management,2393
+qml,2382
+d,2382
+delphi,2347
+shaderlab,2338
+nix,2258
+ada,2227
+cuda,2202
+jinja,2200
+glsl,2178
+processing,2166
+manufacturing,2127
+visual basic,2116
+tsql,2104
+autohotkey,2070
+purescript,2042
+xslt,2000
+prolog,1936
+micropython,1897
+scheme,1896
+roff,1864
+lisp,1795
+plpgsql,1768
+engineering,1765
+business development,1742
+eagle,1726
+racket,1708
+smarty,1672
+sourcepawn,1598
+logos,1518
+othr,1510
+mathematica,1492
+puppet,1414
+tcl,1402
+objective-c++,1386
+openscad,1356
+asl,1294
+rich text format,1286
+healthcare professional,1286
+systemverilog,1236
+finance,1209
+coq,1154
+vala,1088
+ejs,1066
+smalltalk,1050
+visual basic .net,1026
+cobol,1021
+max,984
+plsql,920
+less,882
+applescript,876
+coldfusion,856
+blade,830
+accounting,808
+hlsl,788
+kicad layout,780
+mrkt,759
+postscript,744
+agda,726
+asp,664
+g-code,660
+starlark,658
+stata,648
+game maker language,648
+1c enterprise,646
+reason,624
+project management,618
+mustache,606
+administration,581
+supercollider,580
+autoit,578
+idris,576
+handlebars,566
+openedge abl,550
+pawn,538
+webassembly,518
+hack,506
+astro,492
+forth,490
+standard ml,486
+rescript,482
+sqf,478
+abap,468
+anls,466
+raku,462
+nextflow,420
+lean,418
+saltstack,416
+liquid,416
+nunjucks,410
+v,408
+yacc,398
+rsch,396
+bitbake,390
+nginx,390
+labview,382
+freemarker,372
+cust,372
+smali,372
+zephyr,367
+human resources,366
+cython,358
+apacheconf,358
+design,357
+gherkin,352
+perl 6,348
+bicep,344
+pug,340
+twig,334
+livescript,332
+modelica,322
+mcfunction,320
+m4,314
+awk,312
+mql5,298
+inno setup,294
+markdown,294
+stylus,284
+lgl,282
+objective-j,274
+consulting,273
+xquery,272
+dm,272
+xbase,272
+art,272
+sqlpl,272
+llvm,264
+yara,262
+ags script,256
+purebasic,254
+renpy,248
+genb,245
+sas,242
+nsis,240
+groff,236
+pure data,234
+pr,233
+antlr,230
+education,230
+wrt,230
+jsonnet,228
+ampl,226
+vbscript,226
+quality assurance,224
+gap,224
+advr,221
+idl,216
+cairo,212
+zenscript,208
+asp.net,204
+component pascal,204
+brightscript,204
+stra,203
+gnuplot,202
+protocol buffer,200
+sass,198
+nesc,186
+training,185
+supl,183
+squirrel,182
+robotframework,180
+tla,168
+maxscript,164
+prdm,164
+xtend,164
+zeek,158
+yaml,154
+xml,154
+brainfuck,152
+moonscript,150
+basic,148
+p4,144
+m,144
+bikeshed,142
+digital command language,142
+move,138
+swig,136
+angelscript,134
+motoko,130
+kakounescript,128
+pony,128
+mql4,126
+papyrus,126
+lex,126
+open policy agent,124
+cartocss,122
+q,122
+unrealscript,116
+vim snippet,116
+rebol,114
+freebasic,114
+smt,112
+xojo,112
+dhall,108
+bro,106
+gsc,106
+web ontology language,106
+gcc machine description,104
+stan,102
+common workflow language,102
+isabelle,102
+red,102
+sci,102
+wdl,100
+meson,98
+raml,98
+rascal,94
+prch,93
+scilab,92
+lasso,92
+gosu,92
+fennel,90
+adblock filter list,90
+lilypond,88
+classic asp,88
+vcl,88
+lookml,88
+prod,87
+hy,86
+qmake,86
+pov-ray sdl,84
+ballerina,84
+al,82
+monkey c,82
+modula-2,80
+visual basic 6.0,80
+apl,80
+dtrace,76
+ceylon,76
+netlogo,76
+cue,74
+bluespec,74
+api blueprint,72
+sage,72
+haml,70
+thrift,70
+codeql,68
+jetbrains mps,68
+mercury,68
+ncl,66
+nasl,66
+j,66
+odin,66
+nasal,64
+cirru,64
+io,64
+newlisp,64
+gams,62
+holyc,62
+propeller spin,60
+zil,58
+eiffel,58
+f*,58
+sed,56
+lsl,56
+dist,56
+imagej macro,56
+faust,54
+ats,54
+ooc,54
+janet,52
+gleam,52
+blitzbasic,52
+clips,52
+terra,52
+slim,52
+mako,50
+alloy,48
+cadence,48
+slash,46
+openqasm,46
+uno,46
+monkey,46
+limbo,44
+arc,44
+beef,44
+rexx,42
+routeros script,42
+frege,40
+csound document,40
+emberscript,38
+mirc script,38
+json,38
+boo,38
+inform 7,38
+futhark,38
+yasnippet,36
+graphviz (dot),36
+rpc,36
+jsoniq,36
+zap,36
+cap cds,36
+parrot,36
+factor,36
+chuck,36
+dcpu-16 asm,36
+metal,36
+capn proto,34
+xs,34
+grammatical framework,34
+objectscript,34
+piglatin,34
+q#,32
+opa,32
+xc,32
+vyper,32
+nemerle,32
+4d,30
+realbasic,30
+dataweave,28
+picolisp,28
+nu,28
+xproc,28
+chapel,28
+kaitai struct,28
+nwscript,28
+hoon,28
+mlir,28
+igor pro,26
+mask,26
+blitzmax,26
+diff,26
+pep8,26
+turing,24
+clarion,24
+lolcode,24
+hyphy,24
+shen,24
+fantom,24
+dylan,24
+witcher script,24
+powerbuilder,24
+zephir,22
+e,22
+renderscript,22
+macaulay2,22
+kvlang,22
+mirah,22
+logtalk,22
+cycript,20
+peg.js,20
+netlinx,20
+srecode template,20
+glyph,20
+imba,20
+dafny,20
+euphoria,18
+clean,18
+clarity,18
+rpgle,18
+rmarkdown,18
+latte,18
+pike,18
+cypher,18
+ligolang,16
+cool,16
+cweb,16
+cson,16
+procfile,16
+jq,16
+urweb,16
+pogoscript,16
+fluent,16
+ec,14
+lfe,14
+mtml,14
+singularity,14
+csound,14
+aspectj,14
+modula-3,14
+gdb,14
+oz,14
+volt,12
+ecl,12
+mermaid,12
+flux,12
+kit,12
+slice,12
+dogescript,12
+denizenscript,12
+berry,10
+hiveql,10
+gettext catalog,10
+bison,10
+brighterscript,10
+jasmin,10
+oxygene,10
+portugol,10
+xonsh,10
+promela,10
+marko,10
+nearley,10
+restructuredtext,10
+gaml,10
+stringtemplate,8
+qt script,8
+self,8
+harbour,8
+ring,8
+aidl,8
+riot,8
+mupad,8
+ragel,8
+fancy,8
+wisp,8
+pddl,8
+text,8
+svg,6
+augeas,6
+genero forms,6
+org,6
+ink,6
+csound score,6
+antlers,6
+webidl,6
+golo,6
+tea,6
+genshi,6
+zimpl,6
+boogie,6
+mint,6
+altium designer,6
+x10,4
+pan,4
+wollok,4
+filebench wml,4
+ini,4
+runoff,4
+nit,4
+asciidoc,4
+plantuml,4
+click,4
+redcode,4
+charity,4
+just,4
+befunge,4
+smpl,4
+elvish,4
+krl,4
+smithy,4
+asymptote,4
+opal,2
+windows registry entries,2
+moocode,2
+loomscript,2
+ti program,2
+desktop,2
+quake,2
+earthly,2
+toml,2
+eq,2
+abnf,2
+jolie,2
+txl,2
+xpages,2
+omgrofl,2
+ioke,2
+kicad schematic,2
+gradle,2
+unity3d asset,2
+velocity template language,2
+ox,2
+rouge,2
+edje data collection,2
+sieve,2
+wikitext,2
+wren,2
